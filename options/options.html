@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <title>設定 — Word Lens</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="panel">
+      <h1>設定</h1>
+
+      <section class="field">
+        <label for="api-key">Google Gemini API Key</label>
+        <div class="key-row">
+          <input type="password" id="api-key" placeholder="輸入你的 Gemini API Key" autocomplete="off" />
+          <button type="button" id="toggle-visibility" class="icon-btn" title="顯示/隱藏">👁</button>
+        </div>
+        <p class="masked-display" id="masked-display" hidden>
+          目前金鑰：<span id="masked-value"></span>
+          <button type="button" id="change-key-btn" class="link-btn">更換金鑰</button>
+        </p>
+        <p class="hint">API Key 可在 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> 取得，僅儲存在本機瀏覽器中。</p>
+      </section>
+
+      <section class="field">
+        <label for="model-input">Gemini 模型名稱</label>
+        <input type="text" id="model-input" placeholder="例如 gemini-flash-latest" />
+        <p class="hint">模型名稱會隨時間被 Google 淘汰／更新，若測試失敗可點下方「列出可用模型」直接查詢這組 Key 實際能用的模型。</p>
+        <ul class="model-list" id="model-list" hidden></ul>
+      </section>
+
+      <div class="btn-row">
+        <button type="button" id="save-btn" class="primary-btn">儲存</button>
+        <button type="button" id="test-btn" class="secondary-btn">測試連線</button>
+        <button type="button" id="list-models-btn" class="secondary-btn">列出可用模型</button>
+      </div>
+      <p class="status" id="status-msg" role="status"></p>
+      <p class="test-result" id="test-result" role="status"></p>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Word Lens — OCR 選字翻譯",
+  "version": "0.1.0",
+  "description": "框選網頁上的英文單字，AI 立即辨識並翻譯，自動存成單字卡。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "options_page": "options/options.html",
+  "permissions": ["activeTab", "scripting", "contextMenus", "storage"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+  "commands": {
+    "activate-ocr-mode": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "啟動 OCR 選字模式"
+    }
+  }
+}

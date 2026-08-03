@@ -1,0 +1,106 @@
+.__ocr-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  cursor: crosshair;
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.__ocr-rect {
+  position: fixed;
+  border: 2px solid #4f46e5;
+  background: rgba(79, 70, 229, 0.15);
+  z-index: 2147483647;
+  pointer-events: none;
+}
+
+.__ocr-card {
+  position: fixed;
+  z-index: 2147483647;
+  width: 280px;
+  background: #fff;
+  color: #1f2430;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  font-family: -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif;
+  font-size: 13px;
+  padding: 14px 16px;
+  line-height: 1.5;
+}
+
+.__ocr-card.__ocr-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #555;
+}
+
+.__ocr-card .__ocr-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  border: none;
+  background: none;
+  font-size: 14px;
+  cursor: pointer;
+  color: #888;
+}
+
+.__ocr-card .__ocr-word {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 20px 4px 0;
+}
+
+.__ocr-card .__ocr-pos {
+  display: inline-block;
+  font-size: 11px;
+  color: #4f46e5;
+  background: #eef2ff;
+  border-radius: 4px;
+  padding: 1px 6px;
+  margin-bottom: 6px;
+}
+
+.__ocr-card .__ocr-translation {
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+
+.__ocr-card .__ocr-example {
+  color: #444;
+  margin: 0 0 2px;
+}
+
+.__ocr-card .__ocr-example-tr {
+  color: #888;
+  margin: 0;
+}
+
+.__ocr-card .__ocr-error {
+  color: #dc2626;
+}
+
+.__ocr-card .__ocr-settings-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #4f46e5;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 12px;
+}
+
+.__ocr-spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #ddd;
+  border-top-color: #4f46e5;
+  border-radius: 50%;
+  animation: __ocr-spin 0.7s linear infinite;
+}
+
+@keyframes __ocr-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", "Microsoft JhengHei", sans-serif;
+  background: #f5f6fa;
+  color: #1f2430;
+}
+
+.page-header {
+  padding: 28px 40px 8px;
+}
+
+.page-header h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  padding: 20px 40px 40px;
+}
+
+.card {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px 18px 50px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.card.pinned {
+  border: 1px solid #4f46e5;
+}
+
+.card .word {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 60px 6px 0;
+}
+
+.card .pos {
+  display: inline-block;
+  font-size: 11px;
+  color: #4f46e5;
+  background: #eef2ff;
+  border-radius: 4px;
+  padding: 2px 7px;
+  margin-bottom: 8px;
+}
+
+.card .translation {
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+
+.card .example {
+  font-size: 13px;
+  color: #444;
+  margin: 0 0 3px;
+}
+
+.card .example-tr {
+  font-size: 13px;
+  color: #8a8f9c;
+  margin: 0;
+}
+
+.card .pin-badge {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  font-size: 16px;
+}
+
+.card .actions {
+  position: absolute;
+  bottom: 14px;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  gap: 8px;
+}
+
+.card .actions button {
+  flex: 1;
+  border: 1px solid #d8dbe3;
+  background: #fff;
+  border-radius: 6px;
+  padding: 6px 0;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.card .actions button.pin-btn.active {
+  background: #4f46e5;
+  color: #fff;
+  border-color: #4f46e5;
+}
+
+.card .actions button.delete-btn:hover {
+  background: #fef2f2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
+
+.empty-state {
+  text-align: center;
+  color: #8a8f9c;
+  margin-top: 80px;
+  font-size: 14px;
+}
